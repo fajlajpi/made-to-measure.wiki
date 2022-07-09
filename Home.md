@@ -42,7 +42,9 @@ Idea: Customisable walking tour built out of pre-made blocks.
 Hi! I'm Filip. This is my first Python project that's not straight out of a book!
 
 **My background:** 9 years of tour guiding, bachelor's in Tourism Management.
+
 **My programming background:** Hobbyist Java (Android) programming, ancient PHP and JavaScript experience, some HTML and CSS from back in 2008.
+
 **My goal:** Get to a Junior level in Python
 
 ## Possible future features:

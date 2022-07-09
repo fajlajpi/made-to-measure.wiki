@@ -22,7 +22,7 @@ Idea: Customisable walking tour built out of pre-made blocks.
 ### 1) Build a Tour Construction prototype in Python:
 1) One Location: Old Town Square, max. 5 stops
 2) No SQL, tour data stored directly in code
-3) Parameters specified directly in code
+3) Parameters specified via console
 4) Output by printing to console, stop-by-stop
 
 ### 2) Build the SQL database

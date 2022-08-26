@@ -25,18 +25,12 @@ Idea: Customisable walking tour built out of pre-made blocks.
 3) Parameters specified via console
 4) Output by printing to console, stop-by-stop
 
-### 2) Build the SQL database
-1) Plan the database layout
-2) Set up a local mySQL database accordingly
-3) Upgrade Python code to draw data from DB
+### 2) Move to Django
+1) Set up Models, Views
+2) Carry over Tour generation functionality, now with Django
+3) Look up more options Django offers (GeoDjango, Tags, files...)
 
-### 3) API & FE
-1) Build a simple HTML form front-end
-2) Use Flask API to connect to back-end
-
-### 4) ...
-
-### 5) Profit!
+### 3) Add Front End
 
 ## About the author
 Hi! I'm Filip. This is my first Python project that's not straight out of a book!

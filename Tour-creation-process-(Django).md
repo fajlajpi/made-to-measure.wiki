@@ -25,6 +25,8 @@ Great. Now, where do we do this. I mean, the code to get all this info, would it
 
 I don't think it's a Template thing.
 
-And Models I guess shouldn't know the particulars. So I guess it's a View thing. A View knows which tour it's on, and can ask about stops, and blocks. And then the View passes the data it crunches on to the Template, makes sense.
+And Models I guess shouldn't know the particulars. From the tutorials I feel Models should know things to do with the database, but not the actual viewing and manipulating of an existing instance of the Model.
+
+So I guess it's a View thing. A View knows which tour it's on, and can ask about stops, and blocks. And then the View passes the data it crunches on to the Template, makes sense.
 
 Let's try it then...

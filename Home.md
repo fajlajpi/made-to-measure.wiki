@@ -3,6 +3,23 @@
 
 Idea: Customisable walking tour built out of pre-made blocks.
 
+### More to learn!
+This project is mainly about learning Python, and so (after consulting with an experienced programmer) I will be taking things in a different direction.
+
+## V2: New direction
+The "Old Direction" had an issue: it was a relatively simple concept, which soon stopped being about Python and programming, and became more about writing the right data to construct the tours from. In a way, I got back to where I started - to being a tour guide.
+
+The "New Direction" is about learning, and trying to do things different from what I know and have done in the past.
+
+What does that mean exactly?
+1. Move from rigid pre-planned tours with minor modifications to a more modern, modular approach.
+2. Modify the Models accordingly, probably using more "join" tables and things like that.
+3. Explore GeoDjango, because working with location data otherwise feels silly - we will need functions to find stops in an area, measure distances, plan routes along stops
+4. More that gets discovered along the way!
+
+***
+# V1 description below
+
 ## Basic description: 
 1. User comes to a website and chooses a pre-made "base tour" (e.g.: "Historical tour of the Old Town", "Prague in the 20th Century", "Prague Castle: 2000 years distilled"...)
 2. User selects modifiers to add to the base tour (e.g.: "more music", "child-friendly stories")

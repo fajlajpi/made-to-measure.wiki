@@ -12,10 +12,11 @@ The "Old Direction" had an issue: it was a relatively simple concept, which soon
 The "New Direction" is about learning, and trying to do things different from what I know and have done in the past.
 
 What does that mean exactly?
-1. Move from rigid pre-planned tours with minor modifications to a more modern, modular approach.
-2. Modify the Models accordingly, probably using more "join" tables and things like that.
-3. Explore GeoDjango, because working with location data otherwise feels silly - we will need functions to find stops in an area, measure distances, plan routes along stops
-4. More that gets discovered along the way!
+1. Move from rigid pre-planned tours with minor modifications to a more modern, modular approach: create a "cloud" or "swarm" of stops, and allow the user to pick a start point, and then - either end point, or distance, or duration. For the tour, they would choose their preferred topics. The app would then look in the DB and try to create a tour for them.
+2. Modify the Models accordingly, whatever that's going to mean exactly.
+3. Explore GeoDjango, because working with location data otherwise feels silly - we will need functions to find stops in an area, measure distances, plan routes along stops and more.
+4. GeoDjango need some new kind of database, so that's more to learn.
+5. More that gets discovered along the way!
 
 ***
 # V1 description below
